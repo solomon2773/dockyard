@@ -12,6 +12,12 @@ metadata:
 spec:
   package: "next-devtools-mcp"
   version: "0.4.0"
+  overrides:
+    - package: "@modelcontextprotocol/sdk"
+      version: "1.26.0"
+      reason: |
+        next-devtools-mcp hard-pins @modelcontextprotocol/sdk 1.25.2; GHSA-345p-7cg4-v4c7
+        (HIGH, cross-client data leak) is fixed in 1.26.0. Same-major bump, no API break.
 
 provenance:
   repository_uri: "https://github.com/vercel/next-devtools-mcp"
