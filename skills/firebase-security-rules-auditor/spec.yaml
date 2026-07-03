@@ -11,7 +11,7 @@ spec:
   repository: "https://github.com/firebase/agent-skills"
   ref: "538130c39402a40d9c2586ede87def5914641a33"
   path: "skills/firebase-security-rules-auditor"
-  version: "0.1.2"
+  version: "0.2.0"
 
 provenance:
   repository_uri: "https://github.com/firebase/agent-skills"
