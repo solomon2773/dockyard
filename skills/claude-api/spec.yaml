@@ -11,7 +11,7 @@ spec:
   repository: "https://github.com/anthropics/skills"
   ref: "9d2f1ae187231d8199c64b5b762e1bdf2244733d"  # main as of 2026-04-07
   path: "skills/claude-api"
-  version: "0.1.2"
+  version: "0.2.0"
 
 provenance:
   repository_uri: "https://github.com/anthropics/skills"
