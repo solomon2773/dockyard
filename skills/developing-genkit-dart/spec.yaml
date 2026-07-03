@@ -9,7 +9,7 @@ metadata:
 
 spec:
   repository: "https://github.com/firebase/agent-skills"
-  ref: "02c0a61889121567a9335285eddcf62aa99a2a7c"  # main as of 2026-04-15
+  ref: "538130c39402a40d9c2586ede87def5914641a33"  # main as of 2026-04-15
   path: "skills/developing-genkit-dart"
   version: "0.1.2"
 

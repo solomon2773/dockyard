@@ -9,7 +9,7 @@ metadata:
 
 spec:
   repository: "https://github.com/firebase/agent-skills"
-  ref: "02c0a61889121567a9335285eddcf62aa99a2a7c"
+  ref: "538130c39402a40d9c2586ede87def5914641a33"
   path: "skills/firebase-ai-logic-basics"
   version: "0.1.2"
 
