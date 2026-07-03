@@ -11,7 +11,7 @@ spec:
   repository: "https://github.com/google-gemini/gemini-skills"
   ref: "cfac39e7636294b751a1d09bdde55eba6727de00"  # main as of 2026-03-27
   path: "skills/gemini-interactions-api"
-  version: "0.2.1"
+  version: "0.3.0"
 
 provenance:
   repository_uri: "https://github.com/google-gemini/gemini-skills"
