@@ -9,7 +9,7 @@ metadata:
 
 spec:
   repository: "https://github.com/stripe/agent-toolkit"
-  ref: "ec93d4c4b9ffdbc994ac45ce692d4ec1cdb755f0"  # main as of 2026-04-16
+  ref: "b8d7e28d0cc5690fb0c0be54c84cbfdd7df6e4cd"  # main as of 2026-04-16
   path: "skills/stripe-projects"
   version: "0.2.2"
 
